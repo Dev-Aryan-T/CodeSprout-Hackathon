@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Target IIT 2026</title>
+    <link rel="stylesheet" href="style.css">
+   <link rel="stylesheet" href="path/to/font-awesome/css/font-awesome.min.css">
+   
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/boxicons@latest/css/boxicons.min.css">
+</head>
+<body>
+    <section class="card">
+        <div class="card-circle card-circle1"></div>
+        <div class="card-circle card-circle2"></div>
+
+        <div class="card-container bd-container">
+            <div class="card-glass">
+                <img src="https://m.media-amazon.com/images/I/81YY6nC95zL._UF1000,1000_QL80_.jpg" alt="" class="card-img">
+
+                <div class="card-data">
+                    <h3 class="card-title">PHYSICS</h3>
+                    <span class="card-profession">  &nbsp; &nbsp; &nbsp; &nbsp;  See your progress in Each chapters of PHYSICS</span>
+                </div>
+
+                <a href="physics.html" class="card-button">Click Here</a>
+
+                <div class="card-social">
+                    <a href="https://www.mediafire.com/folder/da07z7lqkt53o/Allen+Physics+Modules" class="card-link"><i class='bx  bx-folder-open'  ></i><br><span class="icon-label">Modules</span></a>
+                    <a href="https://drive.google.com/drive/folders/1E9khyePr4K_9PEP82XmN0I11_CiNRnlU" class="card-link"><i class='bx  bx-folder-open'  ></i><br><span class="icon-label">Test papers</span></a>
+                    <a href="https://www.youtube.com/watch?v=6SNWCB4TB0o&list=PLF_7kfnwLFCHRGQ5f3OwxR_AM2_IzfTXe" class="card-link"><i class='bx  bx-movie-play'  ></i><br> <span class="icon-label">Lectures</span></a>
+                </div>
+            </div>
+
+            <div class="card-glass">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVEYSZMvFdEyzpdVjYnQO2VxNt54LFoUm0vg&s" alt="" class="card-img">
+
+                <div class="card-data">
+                    <h3 class="card-title">MATHS</h3>
+                    <span class="card-profession">   &nbsp; &nbsp; &nbsp; &nbsp;See your progress in Each chapters of MATHS</span>
+                </div>
+
+                <a href="maths.html" class="card-button">Click Here</a>
+
+                <div class="card-social">
+                   <a href="https://www.mediafire.com/folder/4dh3y8yzn7vq3/Allen+Maths+Modules" class="card-link"><i class='bx  bx-folder-open'  ></i><br><span class="icon-label">Modules</span></a>
+                    <a href="https://drive.google.com/drive/folders/1E9khyePr4K_9PEP82XmN0I11_CiNRnlU" class="card-link"><i class='bx  bx-folder-open'  ></i><br><span class="icon-label">Test papers</span></a>
+                    <a href="https://www.youtube.com/watch?v=2jI6fHacUNI&list=PLF_7kfnwLFCEeobOz9WXb5_yB2O9DhBpI" class="card-link"><i class='bx  bx-movie-play'  ></i><br> <span class="icon-label">Lectures</span></a>
+                </div>
+            </div>
+
+            <div class="card-glass">
+                <img src="https://www.askiitians.com/blog/wp-content/uploads/2014/04/gtg.jpg" alt="" class="card-img">
+
+                <div class="card-data">
+                    <h3 class="card-title">CHEMISTRY</h3>
+                    <span class="card-profession">   &nbsp; &nbsp; &nbsp; &nbsp;See your progress in Each chapters of CHEMISTRY</span>
+                </div>
+
+                <a href="chem.html" class="card-button">Click Here</a>
+
+                <div class="card-social">
+                   <a href="https://www.mediafire.com/folder/s6tbcc9rcns8o/Allen+Chemistry+Modules" class="card-link"><i class='bx  bx-folder-open'  ></i><br><span class="icon-label">Modules</span></a>
+                    <a href="https://drive.google.com/drive/folders/1E9khyePr4K_9PEP82XmN0I11_CiNRnlU" class="card-link"><i class='bx  bx-folder-open'  ></i><br><span class="icon-label">Test papers</span></a>
+                    <a href="https://www.youtube.com/watch?v=M1jG3hxJOUU&list=PLF_7kfnwLFCEkzjwl_W62ukKh9fsDWL7h" class="card-link"><i class='bx  bx-movie-play'  ></i><br> <span class="icon-label">Lectures</span></a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <script>
+        document.querySelectorAll('.card-button').forEach(link => {
+      link.addEventListener('click', function(e) {
+        e.preventDefault(); // stop default navigation
+        document.body.classList.add('fade-out');
+        setTimeout(() => {
+          window.location.href = this.href; // redirect after fade-out
+        }, 500); // match transition duration
+      });
+    });
+    </script>
+</body>
+</html>
