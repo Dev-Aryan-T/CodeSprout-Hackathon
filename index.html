@@ -68,15 +68,7 @@
         </div>
     </section>
     <script>
-        document.querySelectorAll('.card-button').forEach(link => {
-      link.addEventListener('click', function(e) {
-        e.preventDefault(); // stop default navigation
-        document.body.classList.add('fade-out');
-        setTimeout(() => {
-          window.location.href = this.href; // redirect after fade-out
-        }, 500); // match transition duration
-      });
-    });
+ 
 
         if (window.location.pathname === "/CodeSprout-Hackathon/") {
         window.location.href = "/CodeSprout-Hackathon/index.html";
@@ -85,3 +77,4 @@
 </body>
 
 </html>
+
